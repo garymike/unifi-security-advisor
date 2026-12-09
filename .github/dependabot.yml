@@ -20,6 +20,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
       github-actions:
         patterns: ["*"]
 
@@ -52,6 +55,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
       tauri:
         patterns: ["@tauri-apps/*"]
       npm-minor-patch:
@@ -64,6 +70,9 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
       tauri:
         patterns: ["tauri", "tauri-*"]
       cargo-minor-patch:
