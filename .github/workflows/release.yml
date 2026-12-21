@@ -27,12 +27,13 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
-          cache: npm
+          # No build caches in this job, npm or Rust. It holds the updater
+          # signing key, and a tag run can restore any cache saved on main, so a
+          # compromised action in an ordinary CI run could plant one that ends up
+          # in a signed release. Release runs were not finding a cache anyway.
+          package-manager-cache: false
       - name: Install Rust
         run: rustup update stable --no-self-update
-      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2.9.3
-        with:
-          workspaces: src-tauri
       - run: npm ci
       # The dependencies that ship, at high or critical, as in test.yml. This
       # workflow triggers on a tag push, and test.yml triggers on branch
