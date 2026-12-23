@@ -1,0 +1,8 @@
+# Values that betterleaks 2.x may ignore, one SHA-256 of the exact value per line.
+# Only list values that are not secret: the SHA-256 of a weak password can be guessed.
+# A listed value is ignored everywhere in this repo, so keep each one explained.
+
+# The fixed AES key that every UniFi console uses to encrypt its backups. It is a published constant, not
+# a credential of this project or of any user, and it is why this repo can read a backup at all. It is in
+# the parser, two decoder tests and the design note that worked the format out.
+a64becdc68329b6b54cd15bf597f75d44446a4f8169b07cf6276399434144dab
