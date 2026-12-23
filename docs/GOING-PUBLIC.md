@@ -44,7 +44,8 @@ for OSS — rewriting it is optional.
 
 - [x] `README.md` rewritten to describe the current TypeScript/Tauri app.
 - [x] `CONTRIBUTING.md` added.
-- [x] `SECURITY.md` vulnerability-report policy is present.
+- [x] Vulnerability-report policy is present: the shared `SECURITY.md` inherited from
+      `garymike/.github`, shown on this repository's Security policy page.
 - [ ] Skim `docs/` and `DECISIONS.md` for anything you'd rather not publish
       (they're design docs — currently fine).
 - [ ] The real backup (`samples/*.unifi`) and signing keys (`~/.tauri/*.key`) are
