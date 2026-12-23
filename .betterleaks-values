@@ -1,7 +1,6 @@
 # Values that betterleaks 2.x may ignore, one SHA-256 of the exact value per line.
 # Only list values that are not secret: the SHA-256 of a weak password can be guessed.
 # A listed value is ignored everywhere in this repo, so keep each one explained.
-# Only betterleaks 1.x needs .gitleaksignore. Delete that file once the shared scan here runs 2.x.
 
 # The fixed AES key that every UniFi console uses to encrypt its backups. It is a published constant, not
 # a credential of this project or of any user, and it is why this repo can read a backup at all. It is in
